@@ -1,0 +1,4 @@
+node_modules/
+.env
+chatbot/server/node_modules/
+chatbot/server/.env
